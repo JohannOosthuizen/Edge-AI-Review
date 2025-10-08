@@ -1,4 +1,4 @@
-Listen to the podcast about this article: [Introduction.mp3](https://raw.githubusercontent.com/johan/Edge-AI-Review/main/Granite-4.0-H-Tiny/Introduction.mp3)
+Listen to the podcast about this article: [Introduction.mp3](https://github.com/JohannOosthuizen/Edge-AI-Review/blob/main/Granite-4.0-H-Tiny/Introduction.mp3)
 
 ## A Developer's Guide to Testing Granite-4.0-H-Tiny: A Practical Showcase for GitHub
 
