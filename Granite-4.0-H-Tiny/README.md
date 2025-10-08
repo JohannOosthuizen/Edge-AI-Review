@@ -1,3 +1,8 @@
+<audio controls>
+  <source src="Introduction.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+
 ## A Developer's Guide to Testing Granite-4.0-H-Tiny: A Practical Showcase for GitHub
 
 ## Section 1: Analysis of the Granite-4.0-H-Tiny Model: The Specialist's Engine
