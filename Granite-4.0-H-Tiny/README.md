@@ -1,7 +1,4 @@
-<audio controls>
-  <source src="https://raw.githubusercontent.com/johan/Edge-AI-Review/main/Granite-4.0-H-Tiny/Introduction.mp3" type="audio/mpeg">
-Your browser does not support the audio element.
-</audio>
+Listen to the podcast about this article: [Introduction.mp3](https://raw.githubusercontent.com/johan/Edge-AI-Review/main/Granite-4.0-H-Tiny/Introduction.mp3)
 
 ## A Developer's Guide to Testing Granite-4.0-H-Tiny: A Practical Showcase for GitHub
 
