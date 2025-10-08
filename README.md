@@ -17,7 +17,7 @@ This repository aims to create a centralized, community-sourced database of benc
 
 ---
 
-##  योगदान कैसे करें (How to Contribute)
+##  (How to Contribute)
 
 Contributing is easy! Just follow these steps.
 
