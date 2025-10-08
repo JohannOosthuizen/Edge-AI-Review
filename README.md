@@ -1,2 +1,2 @@
 # Edge-AI-Review
-I will post personal reviews from newly release edge-compatible AI models here
+ A community repository for reviewing edge AI models, copy the test projects and post your results.
